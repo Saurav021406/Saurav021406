@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
+  <title id="title">Saurav — AI and machine learning developer</title>
+  <desc id="desc">Dark navy portfolio banner with a teal and blue data network, showing a path from data to models to systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D1B"/><stop offset=".7" stop-color="#10243D"/><stop offset="1" stop-color="#0B132D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38D9C4"/><stop offset="1" stop-color="#829AFF"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#3DD9C6" stop-opacity=".25"/><stop offset="1" stop-color="#3DD9C6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#7188B5" stroke-opacity=".11" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="1098" height="298" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1100" height="300" fill="url(#bg)"/>
+    <rect x="575" width="525" height="300" fill="url(#grid)"/>
+    <ellipse cx="871" cy="152" rx="245" ry="170" fill="url(#halo)"/>
+    <path d="M624 32H1070M624 268H1070" stroke="#A8B5D5" stroke-opacity=".12"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M650 190L727 121L799 173L877 75L963 135L1036 90" stroke="#6B83BC" stroke-opacity=".55" stroke-width="1.7"/>
+      <path d="M650 190L710 230L799 173L874 220L963 135L1036 187" stroke="#6B83BC" stroke-opacity=".42" stroke-width="1.5"/>
+      <path d="M727 121L877 75L874 220L1036 187" stroke="#7F9BCA" stroke-opacity=".24" stroke-dasharray="5 7"/>
+      <path d="M650 190L727 121L799 173L877 75L963 135" stroke="url(#accent)" stroke-width="3.5"/>
+    </g>
+    <g fill="#101F37" stroke="#6482B7" stroke-width="2">
+      <circle cx="710" cy="230" r="5"/><circle cx="874" cy="220" r="7"/><circle cx="1036" cy="187" r="5"/><circle cx="1036" cy="90" r="5"/>
+    </g>
+    <g stroke="#0F1C32" stroke-width="3">
+      <circle cx="650" cy="190" r="7" fill="#38D9C4"/><circle cx="727" cy="121" r="8" fill="#49D1CC"/><circle cx="799" cy="173" r="9" fill="#55BFDD"/><circle cx="877" cy="75" r="10" fill="#88A0FF"/><circle cx="963" cy="135" r="11" fill="#91A7FF"/>
+    </g>
+    <g font-family="monospace" font-size="12" letter-spacing="2" fill="#B5C9ED">
+      <text x="632" y="215">DATA</text><text x="849" y="52">MODEL</text><text x="953" y="160">SYSTEM</text>
+    </g>
+    <rect x="52" y="47" width="113" height="5" rx="2.5" fill="url(#accent)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="52" y="82" fill="#B0C4E7" font-size="14" font-weight="600" letter-spacing="3.1">ENGINEERING PORTFOLIO</text>
+      <text x="47" y="158" fill="#F2F6FF" font-size="78" font-weight="700" letter-spacing="-3">Saurav<tspan fill="#38D9C4">.</tspan></text>
+      <text x="52" y="197" fill="#C4D5F1" font-size="24" font-weight="500">AI / ML · Applied Data Science</text>
+      <text x="52" y="237" fill="#92A9C9" font-size="16">Building reliable, measurable AI systems.</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1098" height="298" rx="22" stroke="#334B69" stroke-width="2" fill="none"/>
+</svg>
