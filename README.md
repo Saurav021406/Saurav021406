@@ -1,24 +1,69 @@
-# Hi, I'm Saurav 👋
+<div align="center">
 
-**AI/ML Developer · Applied Data Science · AI Systems Engineering**
+![Saurav — AI/ML and Applied Data Science](./assets/profile-banner.svg)
 
-I build practical machine learning and AI systems, from data pipelines and model evaluation to APIs, interfaces and automation. My projects focus on reproducible experiments, measurable results and thoughtful engineering.
+[**Projects**](#featured-projects) &nbsp; · &nbsp; [**Technical toolkit**](#technical-toolkit) &nbsp; · &nbsp; [**About me**](#about-me)
+
+</div>
+
+## About me
+
+I build practical AI and machine learning systems, from data pipelines and model evaluation to APIs, interfaces and intelligent automation. I'm particularly interested in turning research into reliable software.
 
 ## Featured projects
 
-| Project | Focus | Highlights |
-| --- | --- | --- |
-| [ARGUS 2.0](https://github.com/Saurav021406/argus2.o) | Agent systems and automation | Windows automation through MCP; vision-based agent research with demonstration recording, behavioral cloning and evaluation. |
-| [Nexus AI](https://github.com/Saurav021406/Nexus-Ai) | AI-powered analytics | Dataset preparation, conversational analysis, visualization, forecasting, AutoML and report generation using React and FastAPI. |
-| [GeoVision AI](https://github.com/Saurav021406/GeoVision-AI) | Computer vision | EuroSAT land-cover classification; segmentation and change-detection experiments on synthetic data. |
-| [IEX Price Forecasting](https://github.com/Saurav021406/iex-dam-price-forecasting) | Time-series ML | Compared 14 forecasting approaches; tuned XGBoost achieved approximately 34% lower hourly MAE than the one-day seasonal-naive baseline on held-out data. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saurav021406/argus2.o">01 / ARGUS 2.0</a></h3>
+<strong>AI Agents · Desktop Automation</strong>
+<p>Windows automation through MCP, with a research stack for vision-based agents, demonstration recording and behavioral cloning.</p>
+<sub>Python · PyTorch · MCP</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saurav021406/Nexus-Ai">02 / Nexus AI</a></h3>
+<strong>AI Analytics · Full-Stack</strong>
+<p>Dataset preparation, conversational analysis, visualizations, AutoML, forecasting and report generation in one platform.</p>
+<sub>React · TypeScript · FastAPI · Supabase</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saurav021406/GeoVision-AI">03 / GeoVision AI</a></h3>
+<strong>Computer Vision · Remote Sensing</strong>
+<p>Land-cover classification on EuroSAT, with synthetic-data experiments in segmentation and change detection.</p>
+<sub>CNNs · Transformers · U-Net</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Saurav021406/iex-dam-price-forecasting">04 / IEX Price Forecasting</a></h3>
+<strong>Time Series · Applied ML</strong>
+<p>Compared 14 forecasting approaches. Tuned XGBoost achieved approximately <strong>34% lower hourly MAE</strong> than the one-day seasonal-naive baseline on held-out data.</p>
+<sub>XGBoost · SARIMAX · LSTM / GRU · SHAP</sub>
+
+</td>
+</tr>
+</table>
 
 ## Technical toolkit
 
-- **Machine learning:** Python, scikit-learn, XGBoost, PyTorch, TensorFlow
-- **Data analysis:** pandas, NumPy, SQL, Plotly
-- **Engineering:** FastAPI, React, TypeScript, Git and MCP
-- **Interests:** time-series forecasting, computer vision, AI agents, MLOps and reliable software systems
+| Area | Technologies |
+| :--- | :--- |
+| **Machine learning** | Python · scikit-learn · XGBoost · PyTorch · TensorFlow |
+| **Data and visualization** | pandas · NumPy · SQL · Plotly |
+| **Software engineering** | FastAPI · React · TypeScript · Git · MCP |
+| **Focus areas** | AI agents · Computer vision · Time series · MLOps |
 
-I value clear documentation, repeatable results, tests and honest reporting of model limitations.
+<div align="center">
 
+---
+
+**Build thoughtfully. Measure honestly. Keep learning.**
+
+</div>
